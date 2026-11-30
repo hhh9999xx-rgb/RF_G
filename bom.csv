@@ -1,0 +1,6 @@
+Refs,Qty,Part,Value,Tolerance,Catalog
+D1 D2,2,LED,,,
+R1 R2,2,Resistor,300,,
+U1,1,Arduino Uno,,,
+U2,1,SG90 Micro Servo,,,
+U3,1,RC522 RFID Reader,,,
